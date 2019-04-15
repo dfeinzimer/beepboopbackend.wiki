@@ -1,5 +1,3 @@
-# Articles API Usage
-
 ## Post article
     URL = "http://localhost/articles"
     Content-Type = "application/json"
