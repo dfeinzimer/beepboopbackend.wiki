@@ -34,7 +34,7 @@
         Empty list - []
 
 
-##Get comment count on a article
+## Get comment count on a article
     URL = "http://localhost/comments/count/<article_url>
     Content-Type = "application/json"
     Method = "GET"
