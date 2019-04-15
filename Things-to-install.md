@@ -1,5 +1,3 @@
-## Things to install:
-
 - `pip3 install tavern`
 
 - `pip3 install foreman`
