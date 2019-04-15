@@ -1,7 +1,7 @@
 # Articles API Usage
 
 ## Post article
-    URL = "/articles/new"
+    URL = "http://localhost/articles"
     Content-Type = "application/json"
     Method = "POST"
     Basic-Auth Required: YES
@@ -12,13 +12,15 @@
             "headline": "",
             "content": "",
             "author": "",
-            "article_date": ""
+            "article_date": "",
+            "user_display_name": ""
         }
-        title        - Title of the article            (MANDATORY)
-        headline     - Article headline                (OPTIONAL, LEAVE VALUE BLANK IF UNUSED)
-        content      - Main text/body of the article   (MANDATORY)
-        author       - Name of author                  (MANDATORY)
-        article_date - Date of article MM/DD/YYYY      (MANDATORY)
+        title               - Title of the article            (MANDATORY)
+        headline            - Article headline                (OPTIONAL, LEAVE VALUE BLANK IF UNUSED)
+        content             - Main text/body of the article   (MANDATORY)
+        author              - Name of author                  (MANDATORY)
+        article_date        - Date of article MM/DD/YYYY      (MANDATORY)
+        user_display_name   - Display name of user who poster (MANDATORY)
 
     Response header(s):
         Status-Code:    201
@@ -30,10 +32,10 @@
 
 
 ## Get article
-    URL = "/articles/<ARTICLE_ID>"
+    URL = "http://localhost/articles/<ARTICLE_ID>"
     Content-Type = "application/json"
     Method = "GET"
-    Basic-Auth Required: NO
+    Basic-Auth Required: YES
 
     Response header(s):
         Status-Code:    200
@@ -53,7 +55,7 @@
 
 
 ## Modify article
-    URL = "/articles/<ARTICLE_ID>"
+    URL = "http://localhost/articles/<ARTICLE_ID>"
     Content-Type = "application/json"
     Method = "PATCH"
     Basic-Auth Required: YES
@@ -64,14 +66,16 @@
             "headline": "",
             "content": "",
             "author": "",
-            "article_date": ""
+            "article_date": "",
+            "user_display_name": ""
         }
 
-        title        - Title of the article            (OPTIONAL)
-        headline     - Article headline                (OPTIONAL)
-        content      - Main text/body of the article   (OPTIONAL)
-        author       - Name of author                  (OPTIONAL)
-        article_date - Date of article MM/DD/YYYY      (OPTIONAL)
+        title               - Title of the article            (OPTIONAL)
+        headline            - Article headline                (OPTIONAL)
+        content             - Main text/body of the article   (OPTIONAL)
+        author              - Name of author                  (OPTIONAL)
+        article_date        - Date of article MM/DD/YYYY      (OPTIONAL)
+        user_display_name   - Display name of user who poster (OPTIONAL)
 
     Response header(s):
         Status-Code:    200
@@ -82,7 +86,7 @@
 
 
 ## Delete article
-    URL = "/articles/<ARTICLE_ID>"
+    URL = "http://localhost/articles/<ARTICLE_ID>"
     Content-Type = "application/json"
     Method = "DELETE"
     Basic-Auth Required: YES
@@ -96,10 +100,10 @@
 
 
 ## Get n most recent articles
-    URL = "/articles/recent/<n>"
+    URL = "http://localhost/articles/recent/<n>"
     Content-Type = "application/json"
     Method = "GET"
-    Basic-Auth Required: NO
+    Basic-Auth Required: YES
 
     Response header(s):
         Status-Code:    200
@@ -114,17 +118,18 @@
                 "content": "",
                 "author": "",
                 "article_date": "",
-                "last_modified": ""
+                "last_modified": "",
+                "user_display_name": ""
             }, 
             ...
         ]
 
 
 ## Get the meta-data for n most recent articles
-    URL = "/articles/recent/meta/<n>"
+    URL = "http://localhost/articles/recent/meta/<n>"
     Content-Type = "application/json"
     Method = "GET"
-    Basic-Auth Required: NO
+    Basic-Auth Required: YES
 
     Response header(s):
         Status-Code:    200
@@ -138,7 +143,8 @@
                 "author": "",
                 "article_date": "",
                 "location": "",
-                "article_id": ""
+                "article_id": "",
+                "user_display_name": ""
             }, 
             ...
         ]
