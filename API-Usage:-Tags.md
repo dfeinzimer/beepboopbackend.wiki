@@ -18,7 +18,6 @@
     Response data:
         Empty list - []
 
-##TODO
 ## Delete tag
     URL = "http://localhost/tags/<tag>/<article_url>"
     Content-Type = "application/json"
