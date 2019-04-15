@@ -1,5 +1,3 @@
-# Users API Usage
-
 ## Create user
     URL = "http://localhost/users/new"
     Content-Type = "application/json"
