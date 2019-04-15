@@ -1,7 +1,7 @@
 # Users API Usage
 
 ## Create user
-    URL = "/users"
+    URL = "http://localhost/users/new"
     Content-Type = "application/json"
     Method = "POST"
     Basic-Auth Required: NO
@@ -23,12 +23,9 @@
     Response data:
         Empty list - []
 
-    ### Sample CURL
-        curl --header "Content-Type: application/json"   --request POST   --data '{"email":"dfeinzimer@gmail.com","display_name":"dtf","password":"dtf123"}'   http://localhost:3003/users
-
 
 ## Change password
-    URL = "/users"
+    URL = "http://localhost/users"
     Content-Type = "application/json"
     Method = "PATCH"
     Basic-Auth Required: YES
@@ -50,8 +47,9 @@
     Response data:
         Empty list - []
 
+
 ## Delete user
-    URL = "/users"
+    URL = "http://localhost/users"
     Content-Type = "application/json"
     Method = "DELETE"
     Basic-Auth Required: YES
