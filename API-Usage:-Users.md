@@ -7,7 +7,7 @@
     Request data format:
         {
             "email": "",
-            "diplay_name": "",
+            "display_name": "",
             "password": ""
         }
 
