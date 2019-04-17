@@ -1,14 +1,14 @@
 ## Get a summary feed
-    URL = "http://localhost/rss/summary"
+    URL = "http://localhost/syndication/summary"
     Content-Type = "application/json"
     Method = "GET"
 
 ## Get a feed of a full article posts
-    URL = "http://localhost/rss/full"
+    URL = "http://localhost/syndication/full"
     Content-Type = "application/json"
     Method = "GET"
    
-## Get a feed of a certain article's comments
-    URL = "http://localhost/rss/comments/<article_number>" eg:http://localhost/rss/comments/5
+## Get a feed of comments for all articles
+    URL = "http://localhost/syndication/comments"
     Content-Type = "application/json"
     Method = "GET"
