@@ -10,4 +10,6 @@
 
 - `sudo apt install --yes nginx-extras`
 
+- `sudo apt install --yes python3-cassandra`
+
 - `sudo pip3 install Flask-BasicAuth`
