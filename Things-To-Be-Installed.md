@@ -15,3 +15,7 @@
 - `sudo apt install --yes python3-cassandra`
 
 - `sudo pip3 install Flask-BasicAuth`
+
+- `sudo apt install --yes docker.io`
+
+- `sudo usermod -aG docker $USER`
