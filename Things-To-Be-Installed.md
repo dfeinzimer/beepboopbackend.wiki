@@ -4,6 +4,8 @@
 
 - `pip3 install flask-cassandra`
 
+- `pip3 install cassandra-driver`
+
 - `sudo apt install python-pytest`
 
 - `sudo apt install ruby-foreman`
