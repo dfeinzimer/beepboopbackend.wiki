@@ -6,6 +6,8 @@
 
 - `pip3 install cassandra-driver`
 
+- `pip3 install httpcache`
+
 - `sudo apt install python-pytest`
 
 - `sudo apt install ruby-foreman`
